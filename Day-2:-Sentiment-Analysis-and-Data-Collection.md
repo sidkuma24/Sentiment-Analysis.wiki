@@ -8,6 +8,8 @@ Polarity for such reviews was very easy to decide as there was only one aspect t
 For example:
 `यह चटख रंगों और शार्प डीटेल वाले शानदार फोटो लेता है।`
 
+##### 1. Reviews with single aspect term but more than one sentence
+
 
 
     
