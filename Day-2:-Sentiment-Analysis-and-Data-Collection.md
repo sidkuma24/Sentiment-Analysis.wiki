@@ -9,6 +9,8 @@ For example:
 `यह चटख रंगों और शार्प डीटेल वाले शानदार फोटो लेता है।`
 
 ##### 1. Reviews with single aspect term but more than one sentence
+##### 2. Review with multiple aspect terms spread across multiple sentences
+##### 3. Reviews with 
 
 
 
